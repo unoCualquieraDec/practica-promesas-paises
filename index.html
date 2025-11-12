@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <title>Actividad Promesas</title>
+        <style>
+            body { font-family: system-ui, Arial; margin: 24px; }
+            #log { white-space: pre-wrap; border: 1px solid #ccc; padding: 12px; margin-top: 12px; min-height: 100px; }
+            button { margin-right: 8px; }
+        </style>
+    </head>
+    <body>
+        <h1>Trabajando con promesas + Ruben López</h1>
+        <p>Abre la consola (F12 → Console) para ver los logs.</p>
+
+        <div>
+            <button id="btnAsync">Ejercicio 1 (async/await)</button>
+            <button id="btnThen">Ejercicio 2 (.then/.catch)</button>
+            <button id="btnAll">Ejercicio 3 (Promise.all)</button>
+        </div>
+
+        <div id="log"></div>
+
+        <script type="module" src="./src/main.js"></script>
+    </body>
+</html>
